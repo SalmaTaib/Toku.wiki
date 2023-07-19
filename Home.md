@@ -5,12 +5,8 @@ Enjoy with 'Toku' !
 
 ![HomePage](https://github.com/SalmaTaib/Toku/assets/128481828/20ed0403-99b4-4777-a137-defd49a276d5)
 
-![Family](https://github.com/SalmaTaib/Toku/assets/128481828/6f5cdc7e-8b8d-4600-9b28-4f4a916059f5)
+![Family](https://github.com/SalmaTaib/Toku/assets/128481828/6f5cdc7e-8b8d-4600-9b28-4f4a916059f5)![Number](https://github.com/SalmaTaib/Toku/assets/128481828/e26382a9-f77b-410e-a499-3a58dfa45df7)!
 
-![Number](https://github.com/SalmaTaib/Toku/assets/128481828/e26382a9-f77b-410e-a499-3a58dfa45df7)
-
-![Colors](https://github.com/SalmaTaib/Toku/assets/128481828/e3884787-0072-47a9-9e5b-deb110823e27)
-
-![Phrase](https://github.com/SalmaTaib/Toku/assets/128481828/0283a15e-34ae-4268-9fff-b8b0f1c6d1b9)
+[Colors](https://github.com/SalmaTaib/Toku/assets/128481828/e3884787-0072-47a9-9e5b-deb110823e27)![Phrase](https://github.com/SalmaTaib/Toku/assets/128481828/0283a15e-34ae-4268-9fff-b8b0f1c6d1b9)
 
 
